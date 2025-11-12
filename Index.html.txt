@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desarrollo Web - Práctico</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración del font Inter (Recomendado) -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            /* Relleno superior para compensar el encabezado fijo */
+            padding-top: 5rem;
+            scroll-behavior: smooth;
+        }
+
+        /* Clase para asegurar el desplazamiento suave a las anclas */
+        .scroll-mt-20 {
+            scroll-margin-top: 5rem;
+            /* Ajuste para el encabezado de 5rem (80px) */
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- 1. ENCABEZADO FIJO (Fixed) -->
+    <header class="fixed top-0 left-0 w-full bg-white shadow-lg z-20">
+        <div class="container mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center">
+
+            <!-- 1a. Nombre de la empresa y/o logo (Izquierda) -->
+            <div class="text-2xl font-bold text-indigo-600 mb-3 md:mb-0">
+                Sensa Cine
+            </div>
+
+            <!-- 1b. Opciones del menú (Derecha) -->
+            <nav class="w-full md:w-auto">
+                <ul class="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-8 text-sm font-medium">
+                    <li><a href="#quienes-somos"
+                            class="text-gray-600 hover:text-indigo-600 transition duration-300 p-2 rounded-lg">Quiénes
+                            somos</a></li>
+                    <li><a href="#productos"
+                            class="text-gray-600 hover:text-indigo-600 transition duration-300 p-2 rounded-lg">Productos</a>
+                    </li>
+                    <li><a href="#contacto"
+                            class="text-gray-600 hover:text-indigo-600 transition duration-300 p-2 rounded-lg">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+
+        <!-- SECCIÓN INICIO -->
+        <section id="inicio" class="scroll-mt-20 py-16 text-center bg-indigo-50 rounded-xl shadow-inner mb-16">
+            <h1 class="text-4xl font-extrabold text-indigo-800 mb-6">Bienvenidos a Sensa Cine</h1>
+            <p class="max-w-3xl mx-auto text-lg text-gray-600 mb-8">
+                "¡Bienvenido, cinéfilo! Estás a un clic de la cartelera más completa, las críticas más honestas y todos
+                los tráilers del momento. ¡Tu butaca te espera!"
+            </p>
+            <!-- Imagen que describe la empresa (Placeholder) -->
+            <div class="mx-auto w-full max-w-xl h-64 bg-indigo-200 rounded-lg overflow-hidden shadow-lg">
+                <img src="https://placehold.co/800x400/818CF8/FFFFFF?text=Imagen+de+Equipo" alt="Equipo de trabajo" class="w-full h-full object-cover">
+            </div>
+        </section>
+
+        <!-- SECCIÓN QUIÉNES SOMOS -->
+        <section id="quienes-somos" class="scroll-mt-20 py-16 mb-16 border-b border-gray-200">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Nuestra Misión y Valores</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 bg-white rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold text-indigo-600 mb-3">Visión Clara</h3>
+                    <p class="text-gray-600">Ser líderes en soluciones digitales, creando productos que marquen la
+                        diferencia en la vida de nuestros clientes.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold text-indigo-600 mb-3">Innovación Constante</h3>
+                    <p class="text-gray-600">Adoptamos las últimas tecnologías para ofrecer siempre las herramientas más
+                        eficientes y modernas.</p>
+                </div>
+                <div class="p-6 bg-white rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                    <h3 class="text-xl font-semibold text-indigo-600 mb-3">Compromiso Ético</h3>
+                    <p class="text-gray-600">Trabajamos con transparencia y responsabilidad en cada proyecto que
+                        emprendemos.</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 3. SECCIÓN PRODUCTOS (Uso de Flexbox para el layout responsivo) -->
+        <section id="productos" class="scroll-mt-20 py-16 mb-16">
+            <h2 class="text-3xl font-bold text-gray-800 mb-12 text-center">Nuestros Productos Estrella</h2>
+
+            <!-- Producto 1 -->
+            <article
+                class="flex flex-col md:flex-row items-center bg-white p-6 rounded-xl shadow-lg mb-10 border border-gray-100">
+
+                <!-- Previsualización / Imagen (Izquierda) -->
+                <div class="w-full md:w-1/2 p-4 mb-4 md:mb-0 md:pr-8">
+                    <div class="aspect-video bg-indigo-500 rounded-lg flex items-center justify-center shadow-inner">
+                        <span class="text-white text-lg font-bold">Video/Imagen del Producto A</span>
+                    </div>
+                </div>
+
+                <!-- Nombre y Descripción (Derecha) -->
+                <div class="w-full md:w-1/2 p-4">
+                    <!-- Nombre del producto -->
+                    <h3 class="text-2xl font-bold text-indigo-600 mb-3">Plataforma Analítica Pro</h3>
+                    <!-- Descripción -->
+                    <p class="text-gray-700">
+                        Una solución de Business Intelligence de vanguardia que permite visualizar grandes volúmenes de
+                        datos en tiempo real. Interfaz intuitiva y totalmente personalizable. Ideal para la toma de
+                        decisiones estratégicas.
+                    </p>
+                </div>
+            </article>
+
+            <!-- Producto 2 (Diseño Responsivo Invertido en Desktop) -->
+            <article
+                class="flex flex-col md:flex-row-reverse items-center bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+
+                <!-- Previsualización / Imagen (Izquierda lógica, Derecha visual en desktop) -->
+                <div class="w-full md:w-1/2 p-4 mb-4 md:mb-0 md:pl-8">
+                    <div class="aspect-square bg-gray-300 rounded-lg flex items-center justify-center shadow-inner">
+                        <span class="text-gray-700 text-lg font-bold">Imagen del Producto B</span>
+                    </div>
+                </div>
+
+                <!-- Nombre y Descripción (Derecha lógica, Izquierda visual en desktop) -->
+                <div class="w-full md:w-1/2 p-4">
+                    <!-- Nombre del producto -->
+                    <h3 class="text-2xl font-bold text-indigo-600 mb-3">Gestor de Proyectos Ágiles</h3>
+                    <!-- Descripción -->
+                    <p class="text-gray-700">
+                        Herramienta colaborativa diseñada para equipos remotos. Incluye tableros Kanban, seguimiento de
+                        tareas y reportes automáticos para optimizar el flujo de trabajo.
+                    </p>
+                </div>
+            </article>
+
+        </section>
+
+
+        <!-- 5. SECCIÓN CONTACTO (Formulario típico de contacto) -->
+        <section id="contacto" class="scroll-mt-20 py-16 bg-indigo-50 p-8 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">Contáctanos</h2>
+
+            <form action="#" method="POST" class="max-w-2xl mx-auto space-y-6">
+
+                <div>
+                    <label for="nombre" class="block text-sm font-medium text-gray-700 mb-1">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" required
+                           class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 shadow-sm">
+                </div>
+
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required
+                           class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 shadow-sm">
+                </div>
+
+                <div>
+                    <label for="mensaje" class="block text-sm font-medium text-gray-700 mb-1">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" required
+                              class="w-full p-3 border border-gray-300 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 transition duration-150 shadow-sm"></textarea>
+                </div>
+
+                <div class="text-center">
+                    <button type="submit"
+                            class="w-full md:w-auto px-8 py-3 bg-indigo-600 text-white font-semibold rounded-lg hover:bg-indigo-700 transition duration-300 shadow-md">
+                        Enviar Mensaje
+                    </button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- 6. PIE DE PÁGINA -->
+    <footer class="bg-gray-800 text-white py-6 mt-16">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <!-- Colocar tu nombre, apellido y año. -->
+            <p>&copy; 2025 | Desarrollado por [Tu Nombre y Apellido]</p>
+            <p class="mt-2 text-xs text-gray-400">Implementación de diseño responsivo con Flexbox y Tailwind CSS.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
